@@ -3,6 +3,10 @@
   <!-- Read-only views combining domains; owns no business rules and never changes state (system-behavior §1 rule 2). -->
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
     <ProjectReference Include="..\Modules\Store\Platform.Modules.Store.csproj" />
     <ProjectReference Include="..\Modules\Media\Platform.Modules.Media.csproj" />
     <ProjectReference Include="..\Modules\Catalog\Platform.Modules.Catalog.csproj" />
